@@ -1,0 +1,18 @@
+**Garanti BBVA API**
+- [Ana sayfa](Home)
+- [Kurulum](Kurulum)
+- [Servisler](Servisler)
+- [Ayarlar](Ayarlar)
+- [Hesap Özeti](Hesap-Özeti)
+- [Toplu Ödeme](Toplu-Ödeme)
+- [Sanal Hesap](Sanal-Hesap)
+- [Ödeme İste](Ödeme-İste)
+- [DBS](DBS)
+- [Denetim Günlüğü](Denetim-Günlüğü)
+- [MCP Araçları](MCP-Araçları)
+- [API Notları](API-Notları)
+- [Test](Test)
+- [Geliştirme](Geliştirme)
+- [SSS](SSS)
+
+[GitHub](https://github.com/mbrksntrk/dolibarr-garanti-api) · [buraksenturk.net](https://buraksenturk.net)
